@@ -14,4 +14,4 @@ Commit and Update steps...
 3) git push -u origin master //pushes local updates to repo on GITHUB
 
 Tutorials:
-PWA
+[Based in this Tutorial](https://codelabs.developers.google.com/codelabs/polymer-firebase-pwa/index.html?index=..%2F..%2Findex#0)
