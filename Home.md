@@ -15,3 +15,5 @@ Commit and Update steps...
 
 Tutorials:
 [Based in this Tutorial](https://codelabs.developers.google.com/codelabs/polymer-firebase-pwa/index.html?index=..%2F..%2Findex#0)
+
+[Firebase CLI Docs](https://firebase.google.com/docs/cli/)
