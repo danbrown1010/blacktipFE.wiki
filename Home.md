@@ -1,4 +1,4 @@
-# Welcome to the blacktipFE wiki!
+[Firebase Hosting Docs](https://firebase.google.com/docs/hosting/)# Welcome to the blacktipFE wiki!
 
 ## Front End App is a Progressive Web App built on Firebase with Polymer Controls. 
 
